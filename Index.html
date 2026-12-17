@@ -1,1 +1,117 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10111b">
+  <title>GOVA AI - Learning Assistant</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+
+<body>
+  <div class="app">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="logo">G</div>
+        <div>
+          <h2>GOVA AI</h2>
+          <small>Learning Assistant</small>
+        </div>
+      </div>
+
+      <button id="newChat" class="new-chat">
+        + New Chat
+      </button>
+
+      <h4>YOUR HISTORY</h4>
+      <div id="historyList" class="history-list"></div>
+
+      <div class="sidebar-bottom">
+        <span>GOVA AI v1.0</span>
+        <span>Made for learning</span>
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn">☰</button>
+        <div>
+          <strong>GOVA AI</strong>
+          <span class="online">● AI Assistant</span>
+        </div>
+        <button id="clearChat" class="icon-btn">
+          Clear
+        </button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+
+        <div id="welcome" class="welcome">
+          <div class="welcome-logo">G</div>
+          <h1>Welcome to GOVA AI</h1>
+          <p>Your personal AI-powered learning assistant.</p>
+
+          <div class="suggestions">
+            <button data-prompt="Explain photosynthesis in simple words">
+              🌱 Explain a science topic
+            </button>
+            <button data-prompt="Give me 10 Class 10 mathematics MCQs">
+              📚 Practice MCQs
+            </button>
+            <button data-prompt="Make a study plan for today">
+              📅 Create a study plan
+            </button>
+            <button data-prompt="Explain a difficult topic step by step">
+              🧠 Learn something new
+            </button>
+          </div>
+        </div>
+
+        <div id="messages" class="messages"></div>
+
+      </section>
+
+      <section class="tools">
+        <label class="tool-button">
+          📎 Upload PDF
+          <input id="pdfInput" type="file"
+            accept=".pdf,application/pdf" hidden>
+        </label>
+
+        <button id="quizBtn" class="tool-button">
+          📝 Generate Quiz
+        </button>
+
+        <button id="studyBtn" class="tool-button">
+          🎓 Study Mode
+        </button>
+
+        <span id="fileStatus"></span>
+      </section>
+
+      <footer class="composer">
+        <textarea id="userInput"
+          placeholder="Ask GOVA AI anything..."
+          rows="1"></textarea>
+
+        <button id="voiceBtn" title="Voice input">🎤</button>
+        <button id="sendBtn" class="send">➤</button>
+      </footer>
+
+      <p class="disclaimer">
+        GOVA AI can make mistakes. Verify important information.
+      </p>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
