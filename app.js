@@ -4,7 +4,7 @@
 // ======================================
 
 // 1. BACKEND CONNECTION
-const API_URL = "YOUR_CLOUDFLARE_WORKER_URL";
+const API_URL = "https://gova-ai-backened.vikramadityasingh189.workers.dev/";
 
 // Example:
 // https://gova-ai-backend.yourname.workers.dev
